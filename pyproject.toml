@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sci-anim-kit"
+version = "0.1.0"
+description = "Code-made science explainer animations: 2D glow primitives and a 3D ECG render (Blender) driven by synthetic signals."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["numpy", "opencv-python", "Pillow"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+sci-anim = "sci_anim_kit.cli:main"
+
+[tool.setuptools]
+packages = ["sci_anim_kit"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+sci_anim_kit = ["blender_ecg3d.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
