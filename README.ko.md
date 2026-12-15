@@ -29,6 +29,12 @@
 
 <p align="center"><img src="assets/demo.gif" alt="왼쪽: Blender로 그린 12유도 3D 심전도. 오른쪽: 라이브러리로 그린 2D 반감기 장면." width="88%"></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+왼쪽은 반감기 3시간과 5시간 두 감쇠 곡선을 matplotlib 기본 설정으로 그린 것이에요. 오른쪽은 같은 곡선을 `sci_anim_kit.scenes.decay_frame(5.0)`로 그린 프레임으로, 빛 번짐과 두 곡선 사이의 띠, 50% 선, 분자 선화가 들어가요. `python analysis/before_after.py`로 만들었어요.
+
 ## 🤔 왜 만들었나요
 
 과학 설명 영상에는 늘 비슷한 조각이 필요해요. 스스로 그려지는 빛나는 곡선, 분자 선화, 한 단어만 색이 다른 문장, 가끔 3D 장면이에요. 이 키트는 그 조각을 시간 `t`의 함수로 모아 뒀어요. 그래서 프레임은 `f(t)`이고, 한 장만 뽑든 영상 전체를 뽑든 테스트하든 같은 함수를 불러요. 심전도를 대표 예제로 고른 이유는 실제 환자 없이도 데이터다운 모양이 필요하고, 심박수를 아는 신호라서 검출기를 바로 검증할 수 있기 때문이에요.

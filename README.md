@@ -29,6 +29,12 @@
 
 <p align="center"><img src="assets/demo.gif" alt="Left: 12-lead 3D ECG rendered in Blender. Right: the 2D half-life scene drawn by the library." width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: the two decay curves (half-lives 3 h and 5 h) as a default matplotlib plot. Right: the same curves from `sci_anim_kit.scenes.decay_frame(5.0)`, drawn in code with glow, the band between them, a 50 % line and a molecule glyph. Made with `python analysis/before_after.py`.
+
 ## 🤔 Why
 
 Explainer videos for science topics often need the same few things: glowing curves that draw themselves, molecule line art, a sentence that fades in with one coloured word, and sometimes a 3D scene. This kit holds those pieces as plain functions of time, so a frame is `f(t)` and you can render one still, a whole clip, or test it. The ECG is the showcase because it needs real data shape without real patients: a signal with a known heart rate that you can check the detector against.
