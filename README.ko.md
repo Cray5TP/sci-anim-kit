@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="코드로 그리는 과학 설명 영상. 잡음 섞인 합성 심전도 420개 중 420개를 ±1 bpm 안으로 읽었어요." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="코드로 그리는 과학 설명 영상. 잡음 섞인 합성 심전도 420개 중 420개를 ±1 bpm 안으로 읽었어요." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -22,7 +22,7 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="#%EF%B8%8F-한계">⚠️ 한계</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/results.png" alt="검출된 R파가 표시된 합성 심전도와 심박수 정확도 표" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="검출된 R파가 표시된 합성 심전도와 심박수 정확도 표" width="100%"></p>
 
 > [!WARNING]
 > **의료용이 아니에요.** 모든 신호는 가우시안 합 모델로 코드에서 만든 값이에요. 파형은 모양만 흉내 낸 것이고, 유도별 진폭은 임의로 정했고, R파 검출기는 교육용 스케치예요. 사람에 대해 진단하거나 측정하는 것이 아니에요. 환자 데이터는 들어 있지 않아요.
@@ -31,7 +31,7 @@
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="적용 전과 후 비교" width="100%"></p>
 
 왼쪽은 반감기 3시간과 5시간 두 감쇠 곡선을 matplotlib 기본 설정으로 그린 것이에요. 오른쪽은 같은 곡선을 `sci_anim_kit.scenes.decay_frame(5.0)`로 그린 프레임으로, 빛 번짐과 두 곡선 사이의 띠, 50% 선, 분자 선화가 들어가요. `python analysis/before_after.py`로 만들었어요.
 
@@ -73,11 +73,11 @@ Windows 11 데스크톱 한 대(AMD Zen 4 CPU), Python 3.12.8, numpy 2.4.6, Open
 - **속도.** 3D 한 프레임은 16샘플 기준 0.55초(640x360), 1.06초(960x540), 1.69초(1280x720)예요. 2D 장면은 480x270에서만 24 fps 실시간(34 ms, 예산 41.7 ms)이고, 1080p는 글로우용 큰 블러 때문에 프레임당 약 1초예요.
 
 <table><tr>
-<td width="50%"><img src="assets/fig1.png" alt="그림 1 잡음별 심박수 오차"><br><sub><b>그림 1</b> 잡음 수준별 최대 심박수 오차, 실제 심박수(40~180 bpm)마다 한 줄, 합성(simulated) 신호예요. 0.1 mV 이하에서는 모든 줄이 0.05 bpm 안이에요.</sub></td>
-<td width="50%"><img src="assets/fig2.png" alt="그림 2 R파 검출 F1"><br><sub><b>그림 2</b> 잡음별 R파 F1 점수, 합성 신호예요. 박동이 가장 적은 40 bpm이 먼저 떨어져요.</sub></td>
+<td width="50%"><img src="assets/fig1.ko.png" alt="그림 1 잡음별 심박수 오차"><br><sub><b>그림 1</b> 잡음 수준별 최대 심박수 오차, 실제 심박수(40~180 bpm)마다 한 줄, 합성(simulated) 신호예요. 0.1 mV 이하에서는 모든 줄이 0.05 bpm 안이에요.</sub></td>
+<td width="50%"><img src="assets/fig2.ko.png" alt="그림 2 R파 검출 F1"><br><sub><b>그림 2</b> 잡음별 R파 F1 점수, 합성 신호예요. 박동이 가장 적은 40 bpm이 먼저 떨어져요.</sub></td>
 </tr><tr>
-<td><img src="assets/fig3.png" alt="그림 3 3D 렌더 시간"><br><sub><b>그림 3</b> 3D 심전도 프레임당 렌더 시간, 96프레임 중앙값: 640x360에서 0.55초.</sub></td>
-<td><img src="assets/fig4.png" alt="그림 4 2D 프레임 시간"><br><sub><b>그림 4</b> 2D 장면 프레임당 시간, 20프레임 중앙값: 480x270에서 34 ms, 960x540에서 141 ms.</sub></td>
+<td><img src="assets/fig3.ko.png" alt="그림 3 3D 렌더 시간"><br><sub><b>그림 3</b> 3D 심전도 프레임당 렌더 시간, 96프레임 중앙값: 640x360에서 0.55초.</sub></td>
+<td><img src="assets/fig4.ko.png" alt="그림 4 2D 프레임 시간"><br><sub><b>그림 4</b> 2D 장면 프레임당 시간, 20프레임 중앙값: 480x270에서 34 ms, 960x540에서 141 ms.</sub></td>
 </tr></table>
 
 ## ⚙️ 동작 방식
